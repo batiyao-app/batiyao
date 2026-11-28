@@ -15,7 +15,7 @@ This repository holds Batiyao's public material: what the platform does and the 
 
 ## How it is built
 
-Read [How Batiyao is built](docs/overview.md) for the design principles and guarantees behind each part of the app.
+Read [How Batiyao is built](docs/overview.md) for the design principles and guarantees behind each part of the platform, and [How the Batiyao app is built](docs/app.md) for the design choices in the Android, iPhone and Google TV apps.
 
 ![Batiyao at a glance](docs/architecture.svg)
 
