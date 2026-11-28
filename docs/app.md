@@ -74,13 +74,14 @@ The Batiyao app is built for people whose connection comes and goes, who may be 
 
 ## Permissions
 
-- Each permission is explained in plain words before the phone asks for it, and you answer in the phone's own prompt.
+- Each permission is explained in plain words before the phone asks for it, and you answer in the phone's own prompt. On iPhone the explanation has one button, Continue, which always leads to that prompt.
 - If you decline, the app keeps working without that feature and tells you where to turn it on later.
 - The app does not ask again and again.
 
 ## Accessibility
 
 - Every screen is tested at large text sizes, up to the largest the phone offers, and on small phones. Rows wrap, buttons stack and sheets scroll instead of cutting text off.
+- The main screens and the post composer are checked automatically on phones from the narrowest iPhone to large Android phones, at every text size up to the largest, with the app's own font: nothing may run off the screen or sit on top of anything else.
 - Touch targets are at least 48 points.
 - **Listen** reads posts and messages aloud with the phone's own voices, for people with low vision. Long posts can be summarised on the phone first.
 - Controls are labelled for screen readers.
@@ -90,7 +91,21 @@ The Batiyao app is built for people whose connection comes and goes, who may be 
 - Signing out or deleting the account removes chats, media, caches, history and settings from the phone. Downloaded AI models stay, so they don't need downloading again.
 - Sign-in tokens are kept in the phone's secure storage.
 - The app contains no third-party analytics or advertising trackers.
-- End-to-end encryption for chats is in development. When it ships, the keys that open your messages stay on your devices.
+- End-to-end encryption for chats is in development; see below.
+
+## End-to-end encryption (in development)
+
+Encrypted chats are being built in the app now. The platform's commitments are in [How Batiyao is built](overview.md#messaging-and-calls); this is how the app keeps them.
+
+- **No home-grown cryptography.** The app follows designs that are published and widely reviewed: the key agreement and the "double ratchet" that the Signal messenger published, with signed shared keys for groups. They are built on standard, openly specified building blocks.
+- **Keys stay on your devices.** Each phone, and the TV, makes its own keys. Only the public halves go to Batiyao, so the server can pass messages on but never open them.
+- **A new key for every message.** A key that leaks opens one message, not the conversation before or after it.
+- **Every device gets its own copy.** A message is encrypted separately for each device of each person in the chat, your own other devices included.
+- **Nobody can write as somebody else.** Group messages are signed by the device that sent them, so one member cannot pass a message off as another's.
+- **Tampering is refused.** A damaged or altered message is rejected without disturbing the rest of the conversation.
+- **Children's chats stay outside it**, so guardians keep the protections they have today. The app never offers the switch to a child or to an account of unknown age.
+- **Once on, it stays on** for that chat.
+- **No promises early.** Until encrypted chats are available in the app, it does not describe chats as private or secure.
 
 ## Platforms
 
