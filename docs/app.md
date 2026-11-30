@@ -104,7 +104,7 @@ Encrypted chats are being built in the app now. The platform's commitments are i
 - **Nobody can write as somebody else.** Group messages are signed by the device that sent them, so one member cannot pass a message off as another's.
 - **Tampering is refused.** A damaged or altered message is rejected without disturbing the rest of the conversation.
 - **Children's chats stay outside it**, so guardians keep the protections they have today. The app never offers the switch to a child or to an account of unknown age.
-- **Once on, it stays on** for that chat.
+- **A choice per chat.** Encryption is on by default where everyone in the chat can use it. Either person in a one-to-one chat, or a group's admin, can turn it off, for example to use that chat on the website. Everyone in the chat is told whenever it is turned on or off, and messages already sent stay encrypted.
 - **No promises early.** Until encrypted chats are available in the app, it does not describe chats as private or secure.
 
 ## Platforms
