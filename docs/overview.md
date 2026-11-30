@@ -1,6 +1,6 @@
 # How Batiyao is built
 
-As of November 2026. This is a public overview of Batiyao's design: what the platform does and the guarantees it makes. It is not a technical specification. For the choices made in the apps themselves, read [How the Batiyao app is built](app.md).
+As of November 2026. This is a public overview of Batiyao's design: what the platform does and the guarantees it makes. It is not a technical specification. For a high-level view of how the platform fits together, read [Batiyao system design](system-design.md); for the choices made in the apps themselves, [How the Batiyao app is built](app.md).
 
 ## In one paragraph
 
